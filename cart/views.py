@@ -72,7 +72,7 @@ class AddToCartView(CartMixin, View):
         
         existing_item = cart.items.filter(
             product = product,
-            product_isze = product_size,
+            product_size = product_size,
         ).first()
 
         if existing_item:
